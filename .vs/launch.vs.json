@@ -1,0 +1,15 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "geojson2poly.exe",
+      "name": "geojson2poly.exe",
+      "args": [
+        "d:\\projekte\\garmin\\make_map\\mapindir\\israel\\israel-and-palestine.geojson"
+      ]
+    }
+  ]
+}
