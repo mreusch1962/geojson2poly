@@ -68,3 +68,4 @@ Testing/
 .cache/
 
 /.vs/geojson2poly/
+/.vs/slnx.sqlite
